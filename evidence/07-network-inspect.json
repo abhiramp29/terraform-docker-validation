@@ -1,0 +1,59 @@
+[
+    {
+        "Name": "iac-validation-net",
+        "Id": "ac7f9336c53e3e7bf7f27c6f5685634dea568ef86bc20cebeafab321f2ef5b7b",
+        "Created": "2026-12-06T22:23:21.369871815Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": null,
+            "Config": [
+                {
+                    "Subnet": "172.18.0.0/16",
+                    "Gateway": "172.18.0.1"
+                }
+            ]
+        },
+        "Internal": false,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Options": {
+            "com.docker.network.enable_ipv4": "true",
+            "com.docker.network.enable_ipv6": "false"
+        },
+        "Labels": {},
+        "Containers": {
+            "8c77c2996fad6f9ac7661555adb1e9f3f929b897beb2d12fb8e6c96a3cea636a": {
+                "Name": "test-client",
+                "EndpointID": "83f8fe09d4e8852206da4a430765a06691aaf36326054a59246147b232cf5028",
+                "MacAddress": "6e:54:2b:3e:ee:36",
+                "IPv4Address": "172.18.0.2/16",
+                "IPv6Address": ""
+            },
+            "e4aafc9814c355135af237987a4ba29b0a3441aad0978f44de6231b54d21ba1a": {
+                "Name": "web",
+                "EndpointID": "dcc583afc8d6967a4c1e668da01421a5fe20d4fb43a72386c279b0e5492588f8",
+                "MacAddress": "92:68:5b:67:c9:fe",
+                "IPv4Address": "172.18.0.3/16",
+                "IPv6Address": ""
+            }
+        },
+        "Status": {
+            "IPAM": {
+                "Subnets": {
+                    "172.18.0.0/16": {
+                        "IPsInUse": 5,
+                        "DynamicIPsAvailable": 65531
+                    }
+                }
+            }
+        }
+    }
+]

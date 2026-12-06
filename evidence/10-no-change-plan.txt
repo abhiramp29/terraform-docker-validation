@@ -1,0 +1,10 @@
+[0m[1mdocker_image.alpine: Refreshing state... [id=sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bcalpine:3.20][0m
+[0m[1mdocker_image.nginx: Refreshing state... [id=sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10nginx:1.27-alpine][0m
+[0m[1mdocker_network.validation: Refreshing state... [id=ac7f9336c53e3e7bf7f27c6f5685634dea568ef86bc20cebeafab321f2ef5b7b][0m
+[0m[1mdocker_container.test_client: Refreshing state... [id=8c77c2996fad6f9ac7661555adb1e9f3f929b897beb2d12fb8e6c96a3cea636a][0m
+[0m[1mdocker_container.web: Refreshing state... [id=e4aafc9814c355135af237987a4ba29b0a3441aad0978f44de6231b54d21ba1a][0m
+
+[0m[1m[32mNo changes.[0m[1m Your infrastructure matches the configuration.[0m
+
+[0mTerraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.
