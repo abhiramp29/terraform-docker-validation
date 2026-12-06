@@ -1,0 +1,17 @@
+# Terraform runtime artifacts
+.terraform/
+.tools/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+
+# Sensitive variable inputs
+*.tfvars
+*.tfvars.json
+
+# Local/editor files
+.env
+.DS_Store
+Thumbs.db
