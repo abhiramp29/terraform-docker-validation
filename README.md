@@ -1,6 +1,6 @@
 # Automated Infrastructure Validation (Option 4)
 
-Terraform creates exactly two containers: an Nginx web server (`web`) and an Alpine test client (`test-client`). Both join `iac-validation-net`. Nginx bind-mounts the local `site/index.html`; `test.sh` proves name-based HTTP communication and deliberately checks a failing endpoint.
+Terraform creates exactly two containers: an Nginx web server (`web`) and an Alpine test client (`test-client`). Both join `iac-validation-net`. Nginx bind-mounts the local `site/index.html`; `test.sh` checks name-based HTTP communication and response content.
 
 This mirrors a small CI smoke-test setup: a test client validates a deployed service from inside its network, including an expected-negative test.
 
@@ -13,7 +13,7 @@ terraform validate
 terraform plan
 terraform apply -auto-approve
 ./test.sh
-./test.sh --expect-failure
+./test.sh /intentional-not-found # expected: nonzero exit
 terraform plan   # expected: No changes
 terraform destroy -auto-approve
 ```

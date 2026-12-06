@@ -1,0 +1,3 @@
+wget: server returned error: HTTP/1.1 404 Not Found
+FAIL: HTTP request to web/intentional-not-found failed
+Exit code: 1
