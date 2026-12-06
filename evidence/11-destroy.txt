@@ -1,0 +1,223 @@
+[0m[1mdocker_image.alpine: Refreshing state... [id=sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bcalpine:3.20][0m
+[0m[1mdocker_network.validation: Refreshing state... [id=ac7f9336c53e3e7bf7f27c6f5685634dea568ef86bc20cebeafab321f2ef5b7b][0m
+[0m[1mdocker_image.nginx: Refreshing state... [id=sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10nginx:1.27-alpine][0m
+[0m[1mdocker_container.test_client: Refreshing state... [id=8c77c2996fad6f9ac7661555adb1e9f3f929b897beb2d12fb8e6c96a3cea636a][0m
+[0m[1mdocker_container.web: Refreshing state... [id=e4aafc9814c355135af237987a4ba29b0a3441aad0978f44de6231b54d21ba1a][0m
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  [31m-[0m destroy[0m
+
+Terraform will perform the following actions:
+
+[1m  # docker_container.test_client[0m will be [1m[31mdestroyed[0m
+[0m  [31m-[0m[0m resource "docker_container" "test_client" {
+      [31m-[0m[0m attach                                      = false [90m-> null[0m[0m
+      [31m-[0m[0m command                                     = [
+          [31m-[0m[0m "sh",
+          [31m-[0m[0m "-c",
+          [31m-[0m[0m "while true; do sleep 3600; done",
+        ] [90m-> null[0m[0m
+      [31m-[0m[0m container_read_refresh_timeout_milliseconds = 15000 [90m-> null[0m[0m
+      [31m-[0m[0m cpu_shares                                  = 0 [90m-> null[0m[0m
+      [31m-[0m[0m dns                                         = [] [90m-> null[0m[0m
+      [31m-[0m[0m dns_opts                                    = [] [90m-> null[0m[0m
+      [31m-[0m[0m dns_search                                  = [] [90m-> null[0m[0m
+      [31m-[0m[0m entrypoint                                  = [] [90m-> null[0m[0m
+      [31m-[0m[0m env                                         = [] [90m-> null[0m[0m
+      [31m-[0m[0m group_add                                   = [] [90m-> null[0m[0m
+      [31m-[0m[0m hostname                                    = "8c77c2996fad" [90m-> null[0m[0m
+      [31m-[0m[0m id                                          = "8c77c2996fad6f9ac7661555adb1e9f3f929b897beb2d12fb8e6c96a3cea636a" [90m-> null[0m[0m
+      [31m-[0m[0m image                                       = "sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc" [90m-> null[0m[0m
+      [31m-[0m[0m init                                        = false [90m-> null[0m[0m
+      [31m-[0m[0m ipc_mode                                    = "private" [90m-> null[0m[0m
+      [31m-[0m[0m log_driver                                  = "json-file" [90m-> null[0m[0m
+      [31m-[0m[0m log_opts                                    = {} [90m-> null[0m[0m
+      [31m-[0m[0m logs                                        = false [90m-> null[0m[0m
+      [31m-[0m[0m max_retry_count                             = 0 [90m-> null[0m[0m
+      [31m-[0m[0m memory                                      = 0 [90m-> null[0m[0m
+      [31m-[0m[0m memory_reservation                          = 0 [90m-> null[0m[0m
+      [31m-[0m[0m memory_swap                                 = 0 [90m-> null[0m[0m
+      [31m-[0m[0m must_run                                    = true [90m-> null[0m[0m
+      [31m-[0m[0m name                                        = "test-client" [90m-> null[0m[0m
+      [31m-[0m[0m network_data                                = [
+          [31m-[0m[0m {
+              [31m-[0m[0m gateway                   = "172.18.0.1"
+              [31m-[0m[0m global_ipv6_prefix_length = 0
+              [31m-[0m[0m ip_address                = "172.18.0.2"
+              [31m-[0m[0m ip_prefix_length          = 16
+              [31m-[0m[0m mac_address               = "6e:54:2b:3e:ee:36"
+              [31m-[0m[0m network_name              = "iac-validation-net"
+                [90m# (2 unchanged attributes hidden)[0m[0m
+            },
+        ] [90m-> null[0m[0m
+      [31m-[0m[0m network_mode                                = "bridge" [90m-> null[0m[0m
+      [31m-[0m[0m privileged                                  = false [90m-> null[0m[0m
+      [31m-[0m[0m publish_all_ports                           = false [90m-> null[0m[0m
+      [31m-[0m[0m read_only                                   = false [90m-> null[0m[0m
+      [31m-[0m[0m remove_volumes                              = true [90m-> null[0m[0m
+      [31m-[0m[0m restart                                     = "no" [90m-> null[0m[0m
+      [31m-[0m[0m rm                                          = false [90m-> null[0m[0m
+      [31m-[0m[0m runtime                                     = "runc" [90m-> null[0m[0m
+      [31m-[0m[0m security_opts                               = [] [90m-> null[0m[0m
+      [31m-[0m[0m shm_size                                    = 64 [90m-> null[0m[0m
+      [31m-[0m[0m start                                       = true [90m-> null[0m[0m
+      [31m-[0m[0m stdin_open                                  = false [90m-> null[0m[0m
+      [31m-[0m[0m stop_timeout                                = 0 [90m-> null[0m[0m
+      [31m-[0m[0m storage_opts                                = {} [90m-> null[0m[0m
+      [31m-[0m[0m sysctls                                     = {} [90m-> null[0m[0m
+      [31m-[0m[0m tmpfs                                       = {} [90m-> null[0m[0m
+      [31m-[0m[0m tty                                         = false [90m-> null[0m[0m
+      [31m-[0m[0m wait                                        = false [90m-> null[0m[0m
+      [31m-[0m[0m wait_timeout                                = 60 [90m-> null[0m[0m
+      [31m-[0m[0m working_dir                                 = "/" [90m-> null[0m[0m
+        [90m# (7 unchanged attributes hidden)[0m[0m
+
+      [31m-[0m[0m networks_advanced {
+          [31m-[0m[0m aliases      = [] [90m-> null[0m[0m
+          [31m-[0m[0m name         = "iac-validation-net" [90m-> null[0m[0m
+            [90m# (3 unchanged attributes hidden)[0m[0m
+        }
+    }
+
+[1m  # docker_container.web[0m will be [1m[31mdestroyed[0m
+[0m  [31m-[0m[0m resource "docker_container" "web" {
+      [31m-[0m[0m attach                                      = false [90m-> null[0m[0m
+      [31m-[0m[0m command                                     = [
+          [31m-[0m[0m "nginx",
+          [31m-[0m[0m "-g",
+          [31m-[0m[0m "daemon off;",
+        ] [90m-> null[0m[0m
+      [31m-[0m[0m container_read_refresh_timeout_milliseconds = 15000 [90m-> null[0m[0m
+      [31m-[0m[0m cpu_shares                                  = 0 [90m-> null[0m[0m
+      [31m-[0m[0m dns                                         = [] [90m-> null[0m[0m
+      [31m-[0m[0m dns_opts                                    = [] [90m-> null[0m[0m
+      [31m-[0m[0m dns_search                                  = [] [90m-> null[0m[0m
+      [31m-[0m[0m entrypoint                                  = [
+          [31m-[0m[0m "/docker-entrypoint.sh",
+        ] [90m-> null[0m[0m
+      [31m-[0m[0m env                                         = [] [90m-> null[0m[0m
+      [31m-[0m[0m group_add                                   = [] [90m-> null[0m[0m
+      [31m-[0m[0m hostname                                    = "e4aafc9814c3" [90m-> null[0m[0m
+      [31m-[0m[0m id                                          = "e4aafc9814c355135af237987a4ba29b0a3441aad0978f44de6231b54d21ba1a" [90m-> null[0m[0m
+      [31m-[0m[0m image                                       = "sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10" [90m-> null[0m[0m
+      [31m-[0m[0m init                                        = false [90m-> null[0m[0m
+      [31m-[0m[0m ipc_mode                                    = "private" [90m-> null[0m[0m
+      [31m-[0m[0m log_driver                                  = "json-file" [90m-> null[0m[0m
+      [31m-[0m[0m log_opts                                    = {} [90m-> null[0m[0m
+      [31m-[0m[0m logs                                        = false [90m-> null[0m[0m
+      [31m-[0m[0m max_retry_count                             = 0 [90m-> null[0m[0m
+      [31m-[0m[0m memory                                      = 0 [90m-> null[0m[0m
+      [31m-[0m[0m memory_reservation                          = 0 [90m-> null[0m[0m
+      [31m-[0m[0m memory_swap                                 = 0 [90m-> null[0m[0m
+      [31m-[0m[0m must_run                                    = true [90m-> null[0m[0m
+      [31m-[0m[0m name                                        = "web" [90m-> null[0m[0m
+      [31m-[0m[0m network_data                                = [
+          [31m-[0m[0m {
+              [31m-[0m[0m gateway                   = "172.18.0.1"
+              [31m-[0m[0m global_ipv6_prefix_length = 0
+              [31m-[0m[0m ip_address                = "172.18.0.3"
+              [31m-[0m[0m ip_prefix_length          = 16
+              [31m-[0m[0m mac_address               = "92:68:5b:67:c9:fe"
+              [31m-[0m[0m network_name              = "iac-validation-net"
+                [90m# (2 unchanged attributes hidden)[0m[0m
+            },
+        ] [90m-> null[0m[0m
+      [31m-[0m[0m network_mode                                = "bridge" [90m-> null[0m[0m
+      [31m-[0m[0m privileged                                  = false [90m-> null[0m[0m
+      [31m-[0m[0m publish_all_ports                           = false [90m-> null[0m[0m
+      [31m-[0m[0m read_only                                   = false [90m-> null[0m[0m
+      [31m-[0m[0m remove_volumes                              = true [90m-> null[0m[0m
+      [31m-[0m[0m restart                                     = "no" [90m-> null[0m[0m
+      [31m-[0m[0m rm                                          = false [90m-> null[0m[0m
+      [31m-[0m[0m runtime                                     = "runc" [90m-> null[0m[0m
+      [31m-[0m[0m security_opts                               = [] [90m-> null[0m[0m
+      [31m-[0m[0m shm_size                                    = 64 [90m-> null[0m[0m
+      [31m-[0m[0m start                                       = true [90m-> null[0m[0m
+      [31m-[0m[0m stdin_open                                  = false [90m-> null[0m[0m
+      [31m-[0m[0m stop_signal                                 = "SIGQUIT" [90m-> null[0m[0m
+      [31m-[0m[0m stop_timeout                                = 0 [90m-> null[0m[0m
+      [31m-[0m[0m storage_opts                                = {} [90m-> null[0m[0m
+      [31m-[0m[0m sysctls                                     = {} [90m-> null[0m[0m
+      [31m-[0m[0m tmpfs                                       = {} [90m-> null[0m[0m
+      [31m-[0m[0m tty                                         = false [90m-> null[0m[0m
+      [31m-[0m[0m wait                                        = false [90m-> null[0m[0m
+      [31m-[0m[0m wait_timeout                                = 60 [90m-> null[0m[0m
+      [31m-[0m[0m working_dir                                 = "/" [90m-> null[0m[0m
+        [90m# (6 unchanged attributes hidden)[0m[0m
+
+      [31m-[0m[0m mounts {
+          [31m-[0m[0m read_only = true [90m-> null[0m[0m
+          [31m-[0m[0m source    = "C:/Users/abhir/OneDrive/Desktop/terraform-docker-validation/site" [90m-> null[0m[0m
+          [31m-[0m[0m target    = "/usr/share/nginx/html" [90m-> null[0m[0m
+          [31m-[0m[0m type      = "bind" [90m-> null[0m[0m
+        }
+
+      [31m-[0m[0m networks_advanced {
+          [31m-[0m[0m aliases      = [] [90m-> null[0m[0m
+          [31m-[0m[0m name         = "iac-validation-net" [90m-> null[0m[0m
+            [90m# (3 unchanged attributes hidden)[0m[0m
+        }
+    }
+
+[1m  # docker_image.alpine[0m will be [1m[31mdestroyed[0m
+[0m  [31m-[0m[0m resource "docker_image" "alpine" {
+      [31m-[0m[0m id           = "sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bcalpine:3.20" [90m-> null[0m[0m
+      [31m-[0m[0m image_id     = "sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc" [90m-> null[0m[0m
+      [31m-[0m[0m keep_locally = false [90m-> null[0m[0m
+      [31m-[0m[0m name         = "alpine:3.20" [90m-> null[0m[0m
+      [31m-[0m[0m repo_digest  = "alpine@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc" [90m-> null[0m[0m
+    }
+
+[1m  # docker_image.nginx[0m will be [1m[31mdestroyed[0m
+[0m  [31m-[0m[0m resource "docker_image" "nginx" {
+      [31m-[0m[0m id           = "sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10nginx:1.27-alpine" [90m-> null[0m[0m
+      [31m-[0m[0m image_id     = "sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10" [90m-> null[0m[0m
+      [31m-[0m[0m keep_locally = false [90m-> null[0m[0m
+      [31m-[0m[0m name         = "nginx:1.27-alpine" [90m-> null[0m[0m
+      [31m-[0m[0m repo_digest  = "nginx@sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10" [90m-> null[0m[0m
+    }
+
+[1m  # docker_network.validation[0m will be [1m[31mdestroyed[0m
+[0m  [31m-[0m[0m resource "docker_network" "validation" {
+      [31m-[0m[0m attachable   = false [90m-> null[0m[0m
+      [31m-[0m[0m driver       = "bridge" [90m-> null[0m[0m
+      [31m-[0m[0m id           = "ac7f9336c53e3e7bf7f27c6f5685634dea568ef86bc20cebeafab321f2ef5b7b" [90m-> null[0m[0m
+      [31m-[0m[0m ingress      = false [90m-> null[0m[0m
+      [31m-[0m[0m internal     = false [90m-> null[0m[0m
+      [31m-[0m[0m ipam_driver  = "default" [90m-> null[0m[0m
+      [31m-[0m[0m ipam_options = {} [90m-> null[0m[0m
+      [31m-[0m[0m ipv6         = false [90m-> null[0m[0m
+      [31m-[0m[0m name         = "iac-validation-net" [90m-> null[0m[0m
+      [31m-[0m[0m options      = {
+          [31m-[0m[0m "com.docker.network.enable_ipv4" = "true"
+          [31m-[0m[0m "com.docker.network.enable_ipv6" = "false"
+        } [90m-> null[0m[0m
+      [31m-[0m[0m scope        = "local" [90m-> null[0m[0m
+
+      [31m-[0m[0m ipam_config {
+          [31m-[0m[0m aux_address = {} [90m-> null[0m[0m
+          [31m-[0m[0m gateway     = "172.18.0.1" [90m-> null[0m[0m
+          [31m-[0m[0m subnet      = "172.18.0.0/16" [90m-> null[0m[0m
+            [90m# (1 unchanged attribute hidden)[0m[0m
+        }
+    }
+
+[1mPlan:[0m 0 to add, 0 to change, 5 to destroy.
+[0m
+Changes to Outputs:
+  [31m-[0m[0m network_name = "iac-validation-net" [90m-> null[0m[0m
+  [31m-[0m[0m test_command = "docker exec test-client wget -qO- http://web/" [90m-> null[0m[0m
+[0m[1mdocker_container.test_client: Destroying... [id=8c77c2996fad6f9ac7661555adb1e9f3f929b897beb2d12fb8e6c96a3cea636a][0m[0m
+[0m[1mdocker_container.web: Destroying... [id=e4aafc9814c355135af237987a4ba29b0a3441aad0978f44de6231b54d21ba1a][0m[0m
+[0m[1mdocker_container.test_client: Destruction complete after 0s[0m
+[0m[1mdocker_image.alpine: Destroying... [id=sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bcalpine:3.20][0m[0m
+[0m[1mdocker_container.web: Destruction complete after 0s[0m
+[0m[1mdocker_network.validation: Destroying... [id=ac7f9336c53e3e7bf7f27c6f5685634dea568ef86bc20cebeafab321f2ef5b7b][0m[0m
+[0m[1mdocker_image.nginx: Destroying... [id=sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10nginx:1.27-alpine][0m[0m
+[0m[1mdocker_image.alpine: Destruction complete after 0s[0m
+[0m[1mdocker_image.nginx: Destruction complete after 0s[0m
+[0m[1mdocker_network.validation: Destruction complete after 2s[0m
+[0m[1m[32m
+Destroy complete! Resources: 5 destroyed.
+[0m
