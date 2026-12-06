@@ -1,0 +1,43 @@
+name: Build, deploy and verify
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: 1.11.4
+      - name: Build application image
+        run: docker build -t iac-validation-web:local .
+      - name: Initialize and validate Terraform
+        run: |
+          terraform init -input=false
+          terraform fmt -check
+          terraform validate
+      - name: Deploy infrastructure
+        run: terraform apply -auto-approve -input=false
+      - name: Verify containers and application
+        run: |
+          docker ps
+          docker network inspect iac-validation-net
+          ./test.sh
+          if ./test.sh /intentional-not-found; then
+            echo "Expected the missing page to fail" >&2
+            exit 1
+          fi
+          terraform plan -input=false -detailed-exitcode
+      - name: Destroy infrastructure
+        if: always()
+        run: |
+          if [ -d .terraform ]; then
+            terraform destroy -auto-approve -input=false
+          fi

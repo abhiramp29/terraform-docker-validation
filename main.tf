@@ -16,8 +16,9 @@ resource "docker_network" "validation" {
 }
 
 resource "docker_image" "nginx" {
-  name         = "nginx:1.27-alpine"
+  name         = "iac-validation-web:local"
   keep_locally = false
+
 }
 
 resource "docker_image" "alpine" {
